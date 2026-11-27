@@ -3,8 +3,8 @@
   "name": "io.github.theluckystrike/cpi-inflation-calculator-mcp",
   "title": "CPI Inflation Calculator",
   "description": "Inflation calculator with official BLS CPI 1913 to the latest month, raise vs inflation, SS COLA.",
-  "version": "1.0.0",
-  "websiteUrl": "https://statewage.com/pay-raise-calculator/",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/cpi-inflation-calculator-mcp/",
   "repository": {
     "url": "https://github.com/theluckystrike/cpi-inflation-calculator-mcp",
     "source": "github"
